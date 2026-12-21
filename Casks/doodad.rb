@@ -1,10 +1,10 @@
 cask "doodad" do
-  version "0.1.0"
-  sha256 "ff10eb859dda937314a1e4016cfd0107f2ba40259aad0cbfdd5c62c726639e7f"
+  version "0.2.0"
+  sha256 "45ace35b67ae5c65ac80ff2a853d3a01e7c055fad2ad1d3a48dec2134c0ecf35"
 
   url "https://github.com/mzarabi/Doodad/releases/download/v#{version}/Doodad-#{version}.zip"
   name "Doodad"
-  desc "Menu bar tools: hyper key, clipboard history and window management"
+  desc "Menu bar tools: hyper key, clipboard history, window and cleaning modes"
   homepage "https://github.com/mzarabi/Doodad"
 
   depends_on macos: :tahoe
@@ -24,6 +24,6 @@ cask "doodad" do
   ]
 
   caveats <<~EOS
-    The hyper key and window management need Accessibility.
+    The hyper key, window management and cleaning mode need Accessibility.
   EOS
 end
