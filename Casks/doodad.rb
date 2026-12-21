@@ -22,8 +22,4 @@ cask "doodad" do
     "~/Library/Application Support/Doodad",
     "~/Library/Preferences/dev.zarabi.Doodad.plist",
   ]
-
-  caveats <<~EOS
-    The hyper key, window management and cleaning mode need Accessibility.
-  EOS
 end

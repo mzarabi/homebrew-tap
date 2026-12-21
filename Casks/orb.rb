@@ -1,6 +1,6 @@
 cask "orb" do
-  version "0.1.0"
-  sha256 "35b8cec87cfdb1069207fbd7c6fb3a0978eefd3e78e628fd92858d9e0729d43f"
+  version "0.2.0"
+  sha256 "4bf68813f9eed908e24ec5e968c9494d759805a214df0c70353e767aa35aa5ab"
 
   url "https://github.com/mzarabi/Orb/releases/download/v#{version}/Orb-#{version}.zip"
   name "Orb"
