@@ -1,6 +1,6 @@
 cask "leadkey" do
-  version "0.2.0"
-  sha256 "075ea757e5cc6cffe3f5bb3328f6644eecbdce7d18f92a757e9b6b6316e1740c"
+  version "0.2.1"
+  sha256 "09b148581d8f159ea13810ddf489b6940748058726e1f8ba4755612c370cd30d"
 
   url "https://github.com/mzarabi/LeadKey/releases/download/v#{version}/LeadKey-#{version}.zip"
   name "LeadKey"
