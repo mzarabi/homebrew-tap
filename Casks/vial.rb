@@ -1,6 +1,6 @@
 cask "vial" do
-  version "0.3.0"
-  sha256 "9e38db44e69c1f2a32e805f761cb425987d7e448eeb2ac35577b409d35ed44da"
+  version "0.4.0"
+  sha256 "ce4a49734b16e06ebb2738cd0aa418d87e3fb05dd40a2cf39ca19501bbb27139"
 
   url "https://github.com/mzarabi/Vial/releases/download/v#{version}/Vial-#{version}.zip"
   name "Vial"
