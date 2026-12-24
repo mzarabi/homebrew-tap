@@ -1,6 +1,6 @@
 cask "cmdtabby" do
-  version "0.2.1"
-  sha256 "1492cdf59cf53a0542ce9d63adc3b5184c5b196058ecc4b65adaba2830e40d26"
+  version "0.3.0"
+  sha256 "42c02cbe3017b46a18f2df3e8547cff76706ad1f0cb509bd2c84e032da90e72c"
 
   url "https://github.com/mzarabi/CmdTabby/releases/download/v#{version}/CmdTabby-#{version}.zip"
   name "CmdTabby"
