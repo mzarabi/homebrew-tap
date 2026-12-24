@@ -1,6 +1,6 @@
 cask "doodad" do
-  version "0.7.0"
-  sha256 "c1124090bd8756e095473e48ac73f6de69876ef24979f8bc8c37a5e8b3021a6c"
+  version "0.8.0"
+  sha256 "c31acafa90ee21aed724dbb7eba272cc96abf83929bdf04635c85218a2a7a577"
 
   url "https://github.com/mzarabi/Doodad/releases/download/v#{version}/Doodad-#{version}.zip"
   name "Doodad"
