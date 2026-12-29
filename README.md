@@ -6,6 +6,7 @@ Mac apps by Marcus Zarabi. All need macOS 26 or later.
 brew install --cask mzarabi/tap/cmdtabby
 brew install --cask mzarabi/tap/doodad
 brew install --cask mzarabi/tap/leadkey
+brew install --cask mzarabi/tap/peck
 brew install --cask mzarabi/tap/vial     # Apple silicon only (called Orb before 0.3.0)
 ```
 
