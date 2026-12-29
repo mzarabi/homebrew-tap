@@ -1,6 +1,6 @@
 cask "peck" do
-  version "0.2.2"
-  sha256 "b885e532603aaca82ae9a0322d277651156b24fbe04bcfd4f15af62f427ec527"
+  version "0.3.0"
+  sha256 "c1838fa9c53ca8ac9734682f2f8f71c891d2885757c058632ccfbd4ea35a1619"
 
   url "https://github.com/mzarabi/Peck/releases/download/v#{version}/Peck-#{version}.zip"
   name "Peck"
